@@ -19,7 +19,7 @@ and unit testing.
 ## Technologies
 
 - C#
-- .NET 11
+- .NET 10
 - xUnit
 - Git
 
