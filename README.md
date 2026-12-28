@@ -1,4 +1,4 @@
-#BankingSystem
+# Banking System
 
 Training console banking application in C# and .NET,
 designed for learning OOP, business logic
@@ -21,7 +21,7 @@ and unit testing.
 - C#
 - .NET 11
 - xUnit
--Git
+- Git
 
 ## Architecture
 
