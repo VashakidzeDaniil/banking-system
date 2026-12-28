@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BankingSystem.Tests/Banking_System.Tests.csproj" Id="b4d44c3b-0bfc-48ed-9acd-4ec988d66554" />
+  <Project Path="Banking_System/Banking_System.csproj" />
+</Solution>
